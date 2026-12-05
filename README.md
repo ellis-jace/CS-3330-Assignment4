@@ -2,6 +2,10 @@
 
 A small Java 17 Maven project for an object-oriented programming TDD assignment.
 
+Developed by Brendan Treleven and Jace Ellis
+
+No AI was used on this assignment. 
+
 ## Story
 
 The Enchanted Courier Guild delivers magical packages across fantasy realms. A delivery plan chooses the correct courier creature, seals the package, calculates the coin price, records the delivery, and can notify the customer through a legacy owl-scroll system.
