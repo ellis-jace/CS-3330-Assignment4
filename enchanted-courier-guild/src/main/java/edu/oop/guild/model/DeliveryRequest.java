@@ -18,20 +18,16 @@ public class DeliveryRequest {
 		this.packageType = Objects.requireNonNull(packageType, "Package type cannot be null."); 
 		
 		// Validate that weight is greater than 0 and not null
-		if(this.weightKg <= 0) {
+		if(weightKg <= 0) {
 			throw new IllegalArgumentException("Weight must be greater than 0.");
 		}
-		else {
-			this.weightKg = Objects.requireNonNull(weightKg, "Weight cannot be null.");
-		}
+		this.weightKg = Objects.requireNonNull(weightKg, "Weight cannot be null.");
 		
 		// Validate that distance leagues are greater than 0 and not null
-		if(this.distanceLeagues <= 0) {
+		if(distanceLeagues <= 0) {
 			throw new IllegalArgumentException("Distance must be greater than 0.");
 		}
-		else {
-			this.distanceLeagues = Objects.requireNonNull(distanceLeagues, "Distance cannot be null");
-		}
+		this.distanceLeagues = Objects.requireNonNull(distanceLeagues, "Distance cannot be null");
 		
 		// Validate that destination realm is not null
 		this.destinationRealm = Objects.requireNonNull(destinationRealm); 

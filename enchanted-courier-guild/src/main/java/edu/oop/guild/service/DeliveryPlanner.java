@@ -8,6 +8,7 @@ import edu.oop.guild.log.GuildLog;
 import edu.oop.guild.model.DeliveryPlan;
 import edu.oop.guild.model.DeliveryRequest;
 import edu.oop.guild.model.PackageType;
+import edu.oop.guild.seal.PackageSeal;
 import edu.oop.guild.strategy.DeliveryCostStrategy;
 
 public class DeliveryPlanner {
@@ -35,8 +36,11 @@ public class DeliveryPlanner {
 
         int price = strategy.estimateCoins(request);
         PackageType type = request.getPackageType();
+    
+        PackageSeal seal = factory.createSeal();
+        String sealedLabel = seal.apply(type.label() + " to " + request.getDestinationRealm().displayName());
         		
-        DeliveryPlan plan = new DeliveryPlan(request, courier, type.label(), price);
+        DeliveryPlan plan = new DeliveryPlan(request, courier, sealedLabel, price);
 
         log.record(plan.summary());
 

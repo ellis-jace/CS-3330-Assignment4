@@ -52,6 +52,6 @@ public class DeliveryPlan {
 	
 	// summary method 
 	public String summary() {
-		return this.getCourier().name() + " delivers " + this.getSealedLabel() + " for " + this.getPriceInCoins() + " coins.";
+		return this.getCourier().name() + " delivers " + this.getSealedLabel() + " for " + this.getPriceInCoins() + " coins";
 	}
 }
